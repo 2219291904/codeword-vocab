@@ -1,7 +1,7 @@
 # state.md — 项目进度与交付状态
 
 ## 当前状态
-- **阶段**：开发构建中
+- **阶段**：已上线交付
 - **最后更新**：2026-12-30
 
 ## 任务清单
@@ -12,7 +12,7 @@
 - [x] 完成移动端优先界面 `index.html` 与 `css/styles.css`
 - [x] 通过 JSON 完整性检查、模块语法检查与全链路 JS 集成测试（SRS 调度、持久化、连续天数、CSV 导出、图表渲染）
 - [x] 初始化 Git 仓库，创建语义化提交并推送至 GitHub
-- [ ] 开启并验证 GitHub Pages 线上访问链接（手机可直接打开）
+- [x] 开启并验证 GitHub Pages 线上访问链接（`status: built`，首页/CSS/JS/词库 JSON 均返回 HTTP 200）
 
 ## 关键决策记录
 - 采用零构建原生静态站点方案（HTML/CSS/ES Modules + `data/words.json`），避开构建链与外部 CDN 依赖，保证手机端秒开与 GitHub Pages 直接发布。

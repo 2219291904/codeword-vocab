@@ -7,12 +7,12 @@
 ## 任务清单
 - [x] 确认项目需求与交付模式（单人、网页移动端优先、快速上线、GitHub 仓库 + 过程文档）
 - [x] 编写过程文档：`agent.md`、`spec.md`、`ui-spec.md`、`state.md`
-- [ ] 生成独立词库 `data/words.json`（≥ 320 条软工核心英语词汇）
-- [ ] 实现核心 JS 模块（`store.js`、`srs.js`、`speech.js`、`data.js`、`charts.js`、`app.js`）
-- [ ] 完成移动端优先界面 `index.html` 与 `css/styles.css`
-- [ ] 本地浏览器端到端验证（学习闭环、刷新持久化、记录明细、近 7 天统计、手机视口适配）
-- [ ] 初始化 Git 仓库，推送至 GitHub 并开启 GitHub Pages 线上访问
-- [ ] 验证线上公网链接可访问，交付最终提交说明
+- [x] 生成独立词库 `data/words.json`（324 条软工核心英语词汇，6 大主题各 54 条）
+- [x] 实现核心 JS 模块（`store.js`、`srs.js`、`speech.js`、`data.js`、`charts.js`、`app.js`）
+- [x] 完成移动端优先界面 `index.html` 与 `css/styles.css`
+- [x] 通过 JSON 完整性检查、模块语法检查与全链路 JS 集成测试（SRS 调度、持久化、连续天数、CSV 导出、图表渲染）
+- [x] 初始化 Git 仓库，创建语义化提交并推送至 GitHub
+- [ ] 开启并验证 GitHub Pages 线上访问链接（手机可直接打开）
 
 ## 关键决策记录
 - 采用零构建原生静态站点方案（HTML/CSS/ES Modules + `data/words.json`），避开构建链与外部 CDN 依赖，保证手机端秒开与 GitHub Pages 直接发布。
@@ -20,5 +20,5 @@
 - 严守真实记录原则：不写入任何预设假数据，部署后直接由用户在手机或电脑上真实完成几组学习即可产出可截图的明细与统计数据。
 
 ## 线上地址
-- GitHub 仓库：待发布
-- 线上访问入口（GitHub Pages）：待发布
+- GitHub 仓库：https://github.com/2219291904/codeword-vocab
+- 线上访问入口（GitHub Pages）：https://2219291904.github.io/codeword-vocab/

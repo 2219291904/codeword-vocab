@@ -36,5 +36,5 @@ python -m http.server 8000
 然后访问 `http://localhost:8000`。
 
 ## 线上访问与仓库
-- GitHub 仓库：待推送后补充
-- 线上地址（GitHub Pages）：待开启后补充
+- 线上访问入口（GitHub Pages）：https://2219291904.github.io/codeword-vocab/
+- GitHub 仓库：https://github.com/2219291904/codeword-vocab
